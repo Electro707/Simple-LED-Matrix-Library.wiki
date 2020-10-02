@@ -1,6 +1,6 @@
 ### Here is the current changelog for this library, including any new development branch:
 
-v1.4 (WPI)
+v1.4 (WIP)
 * Officially tested the support of more than 4 LED matrices
 * Added option for left-to-right and right-to-left scrolling
 * TODO: Document new functions
